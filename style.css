@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+
+header {
+    text-align: center;
+    padding: 30px 0;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+header h1 {
+    font-family: arial;
+    font-size: 2.5em;
+    color: #333;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.carros, .Bicicleta {
+    background-color: #000000;
+    color: white;
+    padding: 20px 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+.carros h2, .Bicicleta h3 {
+    color: white;
+    font-size: 1.8em;
+    margin-top: 0;
+    margin-bottom: 50px;
+    display: flex;
+    align-items: baseline;
+}
+
+.carros h2 span,
+.Bicicleta h3 span,
+.carros p span,
+.Bicicleta p span {
+    color: #ffc600;
+    font-weight: bold;
+    margin-left: 6px;
+}
+
+.carros p, .Bicicleta p {
+    color: #cccccc;
+    font-size: 1em;
+    margin-bottom: 20px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #ffc600;
+    color: #1a1a1a;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.botao:hover {
+    background-color: #e6b800;
+}
